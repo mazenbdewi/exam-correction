@@ -1,0 +1,26 @@
+{
+  "templates": [
+    {
+      "template_id": "ladhiqiya_200",
+      "template_name": "نموذج جامعة اللاذقية - 200 سؤال",
+      "file_name": "ladhiqiya_200.json",
+      "questions_count": 200,
+      "options_count": 5,
+      "student_id_digits_count": 10,
+      "is_default": true,
+      "created_at": "2026-05-24T10:55:48",
+      "updated_at": "2026-05-24T12:09:20"
+    },
+    {
+      "template_id": "200",
+      "template_name": "نموذج جامعة اللاذقية - 200 سؤال - نسخة",
+      "file_name": "200.json",
+      "questions_count": 200,
+      "options_count": 5,
+      "student_id_digits_count": 10,
+      "is_default": false,
+      "created_at": "2026-05-24T10:58:04",
+      "updated_at": "2026-05-24T10:58:04"
+    }
+  ]
+}

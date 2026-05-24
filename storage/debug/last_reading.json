@@ -1,0 +1,8735 @@
+{
+  "test_form": {
+    "status": "multiple_answers",
+    "form": null,
+    "message": "يوجد أكثر من اختيار في نموذج الاختبار",
+    "confidence": 0.1818,
+    "choices": [
+      {
+        "label": "A",
+        "row": 0,
+        "column": 0,
+        "ratio": 0.12727272727272726,
+        "selected": true
+      },
+      {
+        "label": "B",
+        "row": 1,
+        "column": 0,
+        "ratio": 0.18181818181818182,
+        "selected": true
+      },
+      {
+        "label": "C",
+        "row": 2,
+        "column": 0,
+        "ratio": 0.10909090909090909,
+        "selected": true
+      },
+      {
+        "label": "D",
+        "row": 3,
+        "column": 0,
+        "ratio": 0.15454545454545454,
+        "selected": true
+      }
+    ]
+  },
+  "student_id": {
+    "success": false,
+    "status": "multiple_answers",
+    "student_number": null,
+    "message": "يوجد أكثر من اختيار في إحدى خانات رقم الطالب",
+    "confidence": 0.1818,
+    "digits": [],
+    "digit_results": [
+      {
+        "column": 1,
+        "digit": null,
+        "status": "multiple_answers",
+        "confidence": 0.1818,
+        "choices": [
+          {
+            "label": "0",
+            "row": 0,
+            "column": 0,
+            "ratio": 0.10909090909090909,
+            "selected": true
+          },
+          {
+            "label": "1",
+            "row": 1,
+            "column": 0,
+            "ratio": 0.07272727272727272,
+            "selected": true
+          },
+          {
+            "label": "2",
+            "row": 2,
+            "column": 0,
+            "ratio": 0.10101010101010101,
+            "selected": true
+          },
+          {
+            "label": "3",
+            "row": 3,
+            "column": 0,
+            "ratio": 0.13636363636363635,
+            "selected": true
+          },
+          {
+            "label": "4",
+            "row": 4,
+            "column": 0,
+            "ratio": 0.14545454545454545,
+            "selected": true
+          },
+          {
+            "label": "5",
+            "row": 5,
+            "column": 0,
+            "ratio": 0.11818181818181818,
+            "selected": true
+          },
+          {
+            "label": "6",
+            "row": 6,
+            "column": 0,
+            "ratio": 0.18181818181818182,
+            "selected": true
+          },
+          {
+            "label": "7",
+            "row": 7,
+            "column": 0,
+            "ratio": 0.09090909090909091,
+            "selected": true
+          },
+          {
+            "label": "8",
+            "row": 8,
+            "column": 0,
+            "ratio": 0.18181818181818182,
+            "selected": true
+          },
+          {
+            "label": "9",
+            "row": 9,
+            "column": 0,
+            "ratio": 0.13636363636363635,
+            "selected": true
+          }
+        ]
+      }
+    ]
+  },
+  "answers": [
+    {
+      "question_number": 1,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5455,
+      "choices": [
+        {
+          "label": "A",
+          "row": 0,
+          "column": 0,
+          "ratio": 0.2818181818181818,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 0,
+          "column": 1,
+          "ratio": 0.36363636363636365,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 0,
+          "column": 2,
+          "ratio": 0.5454545454545454,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 0,
+          "column": 3,
+          "ratio": 0.32727272727272727,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 0,
+          "column": 4,
+          "ratio": 0.32727272727272727,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 2,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.6364,
+      "choices": [
+        {
+          "label": "A",
+          "row": 1,
+          "column": 0,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 1,
+          "column": 1,
+          "ratio": 0.6363636363636364,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 1,
+          "column": 2,
+          "ratio": 0.24242424242424243,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 1,
+          "column": 3,
+          "ratio": 0.2727272727272727,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 1,
+          "column": 4,
+          "ratio": 0.20202020202020202,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 3,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.6091,
+      "choices": [
+        {
+          "label": "A",
+          "row": 2,
+          "column": 0,
+          "ratio": 0.2636363636363636,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 2,
+          "column": 1,
+          "ratio": 0.39090909090909093,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 2,
+          "column": 2,
+          "ratio": 0.6090909090909091,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 2,
+          "column": 3,
+          "ratio": 0.3090909090909091,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 2,
+          "column": 4,
+          "ratio": 0.2,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 4,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5354,
+      "choices": [
+        {
+          "label": "A",
+          "row": 3,
+          "column": 0,
+          "ratio": 0.1919191919191919,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 3,
+          "column": 1,
+          "ratio": 0.5353535353535354,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 3,
+          "column": 2,
+          "ratio": 0.23232323232323232,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 3,
+          "column": 3,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 3,
+          "column": 4,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 5,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5455,
+      "choices": [
+        {
+          "label": "A",
+          "row": 4,
+          "column": 0,
+          "ratio": 0.5454545454545454,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 4,
+          "column": 1,
+          "ratio": 0.3090909090909091,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 4,
+          "column": 2,
+          "ratio": 0.2727272727272727,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 4,
+          "column": 3,
+          "ratio": 0.22727272727272727,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 4,
+          "column": 4,
+          "ratio": 0.19090909090909092,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 6,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.404,
+      "choices": [
+        {
+          "label": "A",
+          "row": 5,
+          "column": 0,
+          "ratio": 0.40404040404040403,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 5,
+          "column": 1,
+          "ratio": 0.26262626262626265,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 5,
+          "column": 2,
+          "ratio": 0.16161616161616163,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 5,
+          "column": 3,
+          "ratio": 0.1919191919191919,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 5,
+          "column": 4,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 7,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5455,
+      "choices": [
+        {
+          "label": "A",
+          "row": 6,
+          "column": 0,
+          "ratio": 0.20909090909090908,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 6,
+          "column": 1,
+          "ratio": 0.5454545454545454,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 6,
+          "column": 2,
+          "ratio": 0.2545454545454545,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 6,
+          "column": 3,
+          "ratio": 0.24545454545454545,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 6,
+          "column": 4,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 8,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5556,
+      "choices": [
+        {
+          "label": "A",
+          "row": 7,
+          "column": 0,
+          "ratio": 0.1717171717171717,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 7,
+          "column": 1,
+          "ratio": 0.25252525252525254,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 7,
+          "column": 2,
+          "ratio": 0.21212121212121213,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 7,
+          "column": 3,
+          "ratio": 0.5555555555555556,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 7,
+          "column": 4,
+          "ratio": 0.15151515151515152,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 9,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5636,
+      "choices": [
+        {
+          "label": "A",
+          "row": 8,
+          "column": 0,
+          "ratio": 0.2636363636363636,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 8,
+          "column": 1,
+          "ratio": 0.5636363636363636,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 8,
+          "column": 2,
+          "ratio": 0.2909090909090909,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 8,
+          "column": 3,
+          "ratio": 0.2636363636363636,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 8,
+          "column": 4,
+          "ratio": 0.22727272727272727,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 10,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5657,
+      "choices": [
+        {
+          "label": "A",
+          "row": 9,
+          "column": 0,
+          "ratio": 0.5656565656565656,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 9,
+          "column": 1,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 9,
+          "column": 2,
+          "ratio": 0.1717171717171717,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 9,
+          "column": 3,
+          "ratio": 0.1919191919191919,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 9,
+          "column": 4,
+          "ratio": 0.16161616161616163,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 11,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5545,
+      "choices": [
+        {
+          "label": "A",
+          "row": 10,
+          "column": 0,
+          "ratio": 0.2545454545454545,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 10,
+          "column": 1,
+          "ratio": 0.2636363636363636,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 10,
+          "column": 2,
+          "ratio": 0.5545454545454546,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 10,
+          "column": 3,
+          "ratio": 0.23636363636363636,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 10,
+          "column": 4,
+          "ratio": 0.16363636363636364,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 12,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5455,
+      "choices": [
+        {
+          "label": "A",
+          "row": 11,
+          "column": 0,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 11,
+          "column": 1,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 11,
+          "column": 2,
+          "ratio": 0.19090909090909092,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 11,
+          "column": 3,
+          "ratio": 0.5454545454545454,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 11,
+          "column": 4,
+          "ratio": 0.11818181818181818,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 13,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4455,
+      "choices": [
+        {
+          "label": "A",
+          "row": 12,
+          "column": 0,
+          "ratio": 0.44545454545454544,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 12,
+          "column": 1,
+          "ratio": 0.2,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 12,
+          "column": 2,
+          "ratio": 0.2545454545454545,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 12,
+          "column": 3,
+          "ratio": 0.2,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 12,
+          "column": 4,
+          "ratio": 0.2,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 14,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4818,
+      "choices": [
+        {
+          "label": "A",
+          "row": 13,
+          "column": 0,
+          "ratio": 0.12727272727272726,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 13,
+          "column": 1,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 13,
+          "column": 2,
+          "ratio": 0.4818181818181818,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 13,
+          "column": 3,
+          "ratio": 0.16363636363636364,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 13,
+          "column": 4,
+          "ratio": 0.13636363636363635,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 15,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.6,
+      "choices": [
+        {
+          "label": "A",
+          "row": 14,
+          "column": 0,
+          "ratio": 0.19090909090909092,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 14,
+          "column": 1,
+          "ratio": 0.6,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 14,
+          "column": 2,
+          "ratio": 0.2818181818181818,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 14,
+          "column": 3,
+          "ratio": 0.23636363636363636,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 14,
+          "column": 4,
+          "ratio": 0.22727272727272727,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 16,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4909,
+      "choices": [
+        {
+          "label": "A",
+          "row": 15,
+          "column": 0,
+          "ratio": 0.13636363636363635,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 15,
+          "column": 1,
+          "ratio": 0.4909090909090909,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 15,
+          "column": 2,
+          "ratio": 0.16363636363636364,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 15,
+          "column": 3,
+          "ratio": 0.19090909090909092,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 15,
+          "column": 4,
+          "ratio": 0.14545454545454545,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 17,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5364,
+      "choices": [
+        {
+          "label": "A",
+          "row": 16,
+          "column": 0,
+          "ratio": 0.5363636363636364,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 16,
+          "column": 1,
+          "ratio": 0.2909090909090909,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 16,
+          "column": 2,
+          "ratio": 0.24545454545454545,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 16,
+          "column": 3,
+          "ratio": 0.23636363636363636,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 16,
+          "column": 4,
+          "ratio": 0.23636363636363636,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 18,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4273,
+      "choices": [
+        {
+          "label": "A",
+          "row": 17,
+          "column": 0,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 17,
+          "column": 1,
+          "ratio": 0.2,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 17,
+          "column": 2,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 17,
+          "column": 3,
+          "ratio": 0.42727272727272725,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 17,
+          "column": 4,
+          "ratio": 0.17272727272727273,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 19,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5545,
+      "choices": [
+        {
+          "label": "A",
+          "row": 18,
+          "column": 0,
+          "ratio": 0.17272727272727273,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 18,
+          "column": 1,
+          "ratio": 0.20909090909090908,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 18,
+          "column": 2,
+          "ratio": 0.24545454545454545,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 18,
+          "column": 3,
+          "ratio": 0.5545454545454546,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 18,
+          "column": 4,
+          "ratio": 0.2636363636363636,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 20,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4818,
+      "choices": [
+        {
+          "label": "A",
+          "row": 19,
+          "column": 0,
+          "ratio": 0.17272727272727273,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 19,
+          "column": 1,
+          "ratio": 0.4818181818181818,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 19,
+          "column": 2,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 19,
+          "column": 3,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 19,
+          "column": 4,
+          "ratio": 0.14545454545454545,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 21,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5253,
+      "choices": [
+        {
+          "label": "A",
+          "row": 20,
+          "column": 0,
+          "ratio": 0.15151515151515152,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 20,
+          "column": 1,
+          "ratio": 0.5252525252525253,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 20,
+          "column": 2,
+          "ratio": 0.21212121212121213,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 20,
+          "column": 3,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 20,
+          "column": 4,
+          "ratio": 0.1919191919191919,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 22,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4273,
+      "choices": [
+        {
+          "label": "A",
+          "row": 21,
+          "column": 0,
+          "ratio": 0.21818181818181817,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 21,
+          "column": 1,
+          "ratio": 0.42727272727272725,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 21,
+          "column": 2,
+          "ratio": 0.16363636363636364,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 21,
+          "column": 3,
+          "ratio": 0.16363636363636364,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 21,
+          "column": 4,
+          "ratio": 0.2,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 23,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.6263,
+      "choices": [
+        {
+          "label": "A",
+          "row": 22,
+          "column": 0,
+          "ratio": 0.12121212121212122,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 22,
+          "column": 1,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 22,
+          "column": 2,
+          "ratio": 0.21212121212121213,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 22,
+          "column": 3,
+          "ratio": 0.6262626262626263,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 22,
+          "column": 4,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 24,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5273,
+      "choices": [
+        {
+          "label": "A",
+          "row": 23,
+          "column": 0,
+          "ratio": 0.5272727272727272,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 23,
+          "column": 1,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 23,
+          "column": 2,
+          "ratio": 0.17272727272727273,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 23,
+          "column": 3,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 23,
+          "column": 4,
+          "ratio": 0.11818181818181818,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 25,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.6162,
+      "choices": [
+        {
+          "label": "A",
+          "row": 24,
+          "column": 0,
+          "ratio": 0.1414141414141414,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 24,
+          "column": 1,
+          "ratio": 0.20202020202020202,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 24,
+          "column": 2,
+          "ratio": 0.6161616161616161,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 24,
+          "column": 3,
+          "ratio": 0.16161616161616163,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 24,
+          "column": 4,
+          "ratio": 0.1414141414141414,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 26,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.6,
+      "choices": [
+        {
+          "label": "A",
+          "row": 25,
+          "column": 0,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 25,
+          "column": 1,
+          "ratio": 0.19090909090909092,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 25,
+          "column": 2,
+          "ratio": 0.2,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 25,
+          "column": 3,
+          "ratio": 0.6,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 25,
+          "column": 4,
+          "ratio": 0.14545454545454545,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 27,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5152,
+      "choices": [
+        {
+          "label": "A",
+          "row": 26,
+          "column": 0,
+          "ratio": 0.5151515151515151,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 26,
+          "column": 1,
+          "ratio": 0.20202020202020202,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 26,
+          "column": 2,
+          "ratio": 0.15151515151515152,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 26,
+          "column": 3,
+          "ratio": 0.10101010101010101,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 26,
+          "column": 4,
+          "ratio": 0.16161616161616163,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 28,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4545,
+      "choices": [
+        {
+          "label": "A",
+          "row": 27,
+          "column": 0,
+          "ratio": 0.45454545454545453,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 27,
+          "column": 1,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 27,
+          "column": 2,
+          "ratio": 0.13636363636363635,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 27,
+          "column": 3,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 27,
+          "column": 4,
+          "ratio": 0.13636363636363635,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 29,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4646,
+      "choices": [
+        {
+          "label": "A",
+          "row": 28,
+          "column": 0,
+          "ratio": 0.13131313131313133,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 28,
+          "column": 1,
+          "ratio": 0.1717171717171717,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 28,
+          "column": 2,
+          "ratio": 0.46464646464646464,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 28,
+          "column": 3,
+          "ratio": 0.1414141414141414,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 28,
+          "column": 4,
+          "ratio": 0.15151515151515152,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 30,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4909,
+      "choices": [
+        {
+          "label": "A",
+          "row": 29,
+          "column": 0,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 29,
+          "column": 1,
+          "ratio": 0.14545454545454545,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 29,
+          "column": 2,
+          "ratio": 0.10909090909090909,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 29,
+          "column": 3,
+          "ratio": 0.4909090909090909,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 29,
+          "column": 4,
+          "ratio": 0.1,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 31,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5182,
+      "choices": [
+        {
+          "label": "A",
+          "row": 30,
+          "column": 0,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 30,
+          "column": 1,
+          "ratio": 0.17272727272727273,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 30,
+          "column": 2,
+          "ratio": 0.5181818181818182,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 30,
+          "column": 3,
+          "ratio": 0.11818181818181818,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 30,
+          "column": 4,
+          "ratio": 0.10909090909090909,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 32,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4636,
+      "choices": [
+        {
+          "label": "A",
+          "row": 31,
+          "column": 0,
+          "ratio": 0.10909090909090909,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 31,
+          "column": 1,
+          "ratio": 0.4636363636363636,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 31,
+          "column": 2,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 31,
+          "column": 3,
+          "ratio": 0.12727272727272726,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 31,
+          "column": 4,
+          "ratio": 0.1,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 33,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5273,
+      "choices": [
+        {
+          "label": "A",
+          "row": 32,
+          "column": 0,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 32,
+          "column": 1,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 32,
+          "column": 2,
+          "ratio": 0.5272727272727272,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 32,
+          "column": 3,
+          "ratio": 0.12727272727272726,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 32,
+          "column": 4,
+          "ratio": 0.14545454545454545,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 34,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4091,
+      "choices": [
+        {
+          "label": "A",
+          "row": 33,
+          "column": 0,
+          "ratio": 0.07272727272727272,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 33,
+          "column": 1,
+          "ratio": 0.12727272727272726,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 33,
+          "column": 2,
+          "ratio": 0.10909090909090909,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 33,
+          "column": 3,
+          "ratio": 0.4090909090909091,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 33,
+          "column": 4,
+          "ratio": 0.06363636363636363,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 35,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4636,
+      "choices": [
+        {
+          "label": "A",
+          "row": 34,
+          "column": 0,
+          "ratio": 0.4636363636363636,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 34,
+          "column": 1,
+          "ratio": 0.14545454545454545,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 34,
+          "column": 2,
+          "ratio": 0.1,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 34,
+          "column": 3,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 34,
+          "column": 4,
+          "ratio": 0.10909090909090909,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 36,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5182,
+      "choices": [
+        {
+          "label": "A",
+          "row": 35,
+          "column": 0,
+          "ratio": 0.5181818181818182,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 35,
+          "column": 1,
+          "ratio": 0.12727272727272726,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 35,
+          "column": 2,
+          "ratio": 0.07272727272727272,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 35,
+          "column": 3,
+          "ratio": 0.11818181818181818,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 35,
+          "column": 4,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 37,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4818,
+      "choices": [
+        {
+          "label": "A",
+          "row": 36,
+          "column": 0,
+          "ratio": 0.05454545454545454,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 36,
+          "column": 1,
+          "ratio": 0.4818181818181818,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 36,
+          "column": 2,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 36,
+          "column": 3,
+          "ratio": 0.13636363636363635,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 36,
+          "column": 4,
+          "ratio": 0.10909090909090909,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 38,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.6182,
+      "choices": [
+        {
+          "label": "A",
+          "row": 37,
+          "column": 0,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 37,
+          "column": 1,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 37,
+          "column": 2,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 37,
+          "column": 3,
+          "ratio": 0.6181818181818182,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 37,
+          "column": 4,
+          "ratio": 0.06363636363636363,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 39,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4636,
+      "choices": [
+        {
+          "label": "A",
+          "row": 38,
+          "column": 0,
+          "ratio": 0.4636363636363636,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 38,
+          "column": 1,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 38,
+          "column": 2,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 38,
+          "column": 3,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 38,
+          "column": 4,
+          "ratio": 0.07272727272727272,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 40,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5556,
+      "choices": [
+        {
+          "label": "A",
+          "row": 39,
+          "column": 0,
+          "ratio": 0.06060606060606061,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 39,
+          "column": 1,
+          "ratio": 0.5555555555555556,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 39,
+          "column": 2,
+          "ratio": 0.04040404040404041,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 39,
+          "column": 3,
+          "ratio": 0.050505050505050504,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 39,
+          "column": 4,
+          "ratio": 0.08080808080808081,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 41,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4727,
+      "choices": [
+        {
+          "label": "A",
+          "row": 40,
+          "column": 0,
+          "ratio": 0.07272727272727272,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 40,
+          "column": 1,
+          "ratio": 0.4727272727272727,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 40,
+          "column": 2,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 40,
+          "column": 3,
+          "ratio": 0.045454545454545456,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 40,
+          "column": 4,
+          "ratio": 0.05454545454545454,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 42,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5152,
+      "choices": [
+        {
+          "label": "A",
+          "row": 41,
+          "column": 0,
+          "ratio": 0.050505050505050504,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 41,
+          "column": 1,
+          "ratio": 0.5151515151515151,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 41,
+          "column": 2,
+          "ratio": 0.0707070707070707,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 41,
+          "column": 3,
+          "ratio": 0.08080808080808081,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 41,
+          "column": 4,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 43,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5455,
+      "choices": [
+        {
+          "label": "A",
+          "row": 42,
+          "column": 0,
+          "ratio": 0.5454545454545454,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 42,
+          "column": 1,
+          "ratio": 0.07272727272727272,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 42,
+          "column": 2,
+          "ratio": 0.03636363636363636,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 42,
+          "column": 3,
+          "ratio": 0.06363636363636363,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 42,
+          "column": 4,
+          "ratio": 0.05454545454545454,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 44,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5253,
+      "choices": [
+        {
+          "label": "A",
+          "row": 43,
+          "column": 0,
+          "ratio": 0.0707070707070707,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 43,
+          "column": 1,
+          "ratio": 0.5252525252525253,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 43,
+          "column": 2,
+          "ratio": 0.050505050505050504,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 43,
+          "column": 3,
+          "ratio": 0.08080808080808081,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 43,
+          "column": 4,
+          "ratio": 0.010101010101010102,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 45,
+      "answer": "B",
+      "status": "valid",
+      "confidence": 0.5273,
+      "choices": [
+        {
+          "label": "A",
+          "row": 44,
+          "column": 0,
+          "ratio": 0.05454545454545454,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 44,
+          "column": 1,
+          "ratio": 0.5272727272727272,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 44,
+          "column": 2,
+          "ratio": 0.00909090909090909,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 44,
+          "column": 3,
+          "ratio": 0.03636363636363636,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 44,
+          "column": 4,
+          "ratio": 0.00909090909090909,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 46,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.6364,
+      "choices": [
+        {
+          "label": "A",
+          "row": 45,
+          "column": 0,
+          "ratio": 0.6363636363636364,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 45,
+          "column": 1,
+          "ratio": 0.06060606060606061,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 45,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 45,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 45,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 47,
+      "answer": "A",
+      "status": "valid",
+      "confidence": 0.4818,
+      "choices": [
+        {
+          "label": "A",
+          "row": 46,
+          "column": 0,
+          "ratio": 0.4818181818181818,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 46,
+          "column": 1,
+          "ratio": 0.03636363636363636,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 46,
+          "column": 2,
+          "ratio": 0.045454545454545456,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 46,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 46,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 48,
+      "answer": "C",
+      "status": "valid",
+      "confidence": 0.5758,
+      "choices": [
+        {
+          "label": "A",
+          "row": 47,
+          "column": 0,
+          "ratio": 0.020202020202020204,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 47,
+          "column": 1,
+          "ratio": 0.050505050505050504,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 47,
+          "column": 2,
+          "ratio": 0.5757575757575758,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 47,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 47,
+          "column": 4,
+          "ratio": 0.020202020202020204,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 49,
+      "answer": "C",
+      "status": "valid",
+      "confidence": 0.5455,
+      "choices": [
+        {
+          "label": "A",
+          "row": 48,
+          "column": 0,
+          "ratio": 0.01818181818181818,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 48,
+          "column": 1,
+          "ratio": 0.03636363636363636,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 48,
+          "column": 2,
+          "ratio": 0.5454545454545454,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 48,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 48,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 50,
+      "answer": "B",
+      "status": "valid",
+      "confidence": 0.4273,
+      "choices": [
+        {
+          "label": "A",
+          "row": 49,
+          "column": 0,
+          "ratio": 0.03636363636363636,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 49,
+          "column": 1,
+          "ratio": 0.42727272727272725,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 49,
+          "column": 2,
+          "ratio": 0.00909090909090909,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 49,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 49,
+          "column": 4,
+          "ratio": 0.00909090909090909,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 51,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5758,
+      "choices": [
+        {
+          "label": "A",
+          "row": 0,
+          "column": 0,
+          "ratio": 0.25252525252525254,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 0,
+          "column": 1,
+          "ratio": 0.3333333333333333,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 0,
+          "column": 2,
+          "ratio": 0.5757575757575758,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 0,
+          "column": 3,
+          "ratio": 0.25252525252525254,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 0,
+          "column": 4,
+          "ratio": 0.26262626262626265,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 52,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.6061,
+      "choices": [
+        {
+          "label": "A",
+          "row": 1,
+          "column": 0,
+          "ratio": 0.20202020202020202,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 1,
+          "column": 1,
+          "ratio": 0.6060606060606061,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 1,
+          "column": 2,
+          "ratio": 0.15151515151515152,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 1,
+          "column": 3,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 1,
+          "column": 4,
+          "ratio": 0.16161616161616163,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 53,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5051,
+      "choices": [
+        {
+          "label": "A",
+          "row": 2,
+          "column": 0,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 2,
+          "column": 1,
+          "ratio": 0.24242424242424243,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 2,
+          "column": 2,
+          "ratio": 0.5050505050505051,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 2,
+          "column": 3,
+          "ratio": 0.2222222222222222,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 2,
+          "column": 4,
+          "ratio": 0.13131313131313133,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 54,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.3818,
+      "choices": [
+        {
+          "label": "A",
+          "row": 3,
+          "column": 0,
+          "ratio": 0.19090909090909092,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 3,
+          "column": 1,
+          "ratio": 0.38181818181818183,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 3,
+          "column": 2,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 3,
+          "column": 3,
+          "ratio": 0.14545454545454545,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 3,
+          "column": 4,
+          "ratio": 0.13636363636363635,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 55,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.2182,
+      "choices": [
+        {
+          "label": "A",
+          "row": 4,
+          "column": 0,
+          "ratio": 0.21818181818181817,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 4,
+          "column": 1,
+          "ratio": 0.10909090909090909,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 4,
+          "column": 2,
+          "ratio": 0.12727272727272726,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 4,
+          "column": 3,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 4,
+          "column": 4,
+          "ratio": 0.06363636363636363,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 56,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.1545,
+      "choices": [
+        {
+          "label": "A",
+          "row": 5,
+          "column": 0,
+          "ratio": 0.13636363636363635,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 5,
+          "column": 1,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 5,
+          "column": 2,
+          "ratio": 0.13636363636363635,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 5,
+          "column": 3,
+          "ratio": 0.10909090909090909,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 5,
+          "column": 4,
+          "ratio": 0.13636363636363635,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 57,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.0909,
+      "choices": [
+        {
+          "label": "A",
+          "row": 6,
+          "column": 0,
+          "ratio": 0.0707070707070707,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 6,
+          "column": 1,
+          "ratio": 0.08080808080808081,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 6,
+          "column": 2,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 6,
+          "column": 3,
+          "ratio": 0.050505050505050504,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 6,
+          "column": 4,
+          "ratio": 0.010101010101010102,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 58,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.0909,
+      "choices": [
+        {
+          "label": "A",
+          "row": 7,
+          "column": 0,
+          "ratio": 0.08080808080808081,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 7,
+          "column": 1,
+          "ratio": 0.0707070707070707,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 7,
+          "column": 2,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 7,
+          "column": 3,
+          "ratio": 0.08080808080808081,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 7,
+          "column": 4,
+          "ratio": 0.04040404040404041,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 59,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.1212,
+      "choices": [
+        {
+          "label": "A",
+          "row": 8,
+          "column": 0,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 8,
+          "column": 1,
+          "ratio": 0.08080808080808081,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 8,
+          "column": 2,
+          "ratio": 0.1111111111111111,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 8,
+          "column": 3,
+          "ratio": 0.12121212121212122,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 8,
+          "column": 4,
+          "ratio": 0.030303030303030304,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 60,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.3727,
+      "choices": [
+        {
+          "label": "A",
+          "row": 9,
+          "column": 0,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 9,
+          "column": 1,
+          "ratio": 0.37272727272727274,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 9,
+          "column": 2,
+          "ratio": 0.17272727272727273,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 9,
+          "column": 3,
+          "ratio": 0.19090909090909092,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 9,
+          "column": 4,
+          "ratio": 0.17272727272727273,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 61,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4364,
+      "choices": [
+        {
+          "label": "A",
+          "row": 10,
+          "column": 0,
+          "ratio": 0.43636363636363634,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 10,
+          "column": 1,
+          "ratio": 0.12727272727272726,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 10,
+          "column": 2,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 10,
+          "column": 3,
+          "ratio": 0.14545454545454545,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 10,
+          "column": 4,
+          "ratio": 0.14545454545454545,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 62,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5455,
+      "choices": [
+        {
+          "label": "A",
+          "row": 11,
+          "column": 0,
+          "ratio": 0.22727272727272727,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 11,
+          "column": 1,
+          "ratio": 0.24545454545454545,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 11,
+          "column": 2,
+          "ratio": 0.5454545454545454,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 11,
+          "column": 3,
+          "ratio": 0.22727272727272727,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 11,
+          "column": 4,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 63,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5545,
+      "choices": [
+        {
+          "label": "A",
+          "row": 12,
+          "column": 0,
+          "ratio": 0.17272727272727273,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 12,
+          "column": 1,
+          "ratio": 0.10909090909090909,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 12,
+          "column": 2,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 12,
+          "column": 3,
+          "ratio": 0.5545454545454546,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 12,
+          "column": 4,
+          "ratio": 0.1,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 64,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4545,
+      "choices": [
+        {
+          "label": "A",
+          "row": 13,
+          "column": 0,
+          "ratio": 0.45454545454545453,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 13,
+          "column": 1,
+          "ratio": 0.13131313131313133,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 13,
+          "column": 2,
+          "ratio": 0.13131313131313133,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 13,
+          "column": 3,
+          "ratio": 0.16161616161616163,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 13,
+          "column": 4,
+          "ratio": 0.13131313131313133,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 65,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.404,
+      "choices": [
+        {
+          "label": "A",
+          "row": 14,
+          "column": 0,
+          "ratio": 0.13131313131313133,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 14,
+          "column": 1,
+          "ratio": 0.21212121212121213,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 14,
+          "column": 2,
+          "ratio": 0.40404040404040403,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 14,
+          "column": 3,
+          "ratio": 0.20202020202020202,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 14,
+          "column": 4,
+          "ratio": 0.1919191919191919,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 66,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.2091,
+      "choices": [
+        {
+          "label": "A",
+          "row": 15,
+          "column": 0,
+          "ratio": 0.13636363636363635,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 15,
+          "column": 1,
+          "ratio": 0.20909090909090908,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 15,
+          "column": 2,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 15,
+          "column": 3,
+          "ratio": 0.10909090909090909,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 15,
+          "column": 4,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 67,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.1727,
+      "choices": [
+        {
+          "label": "A",
+          "row": 16,
+          "column": 0,
+          "ratio": 0.1,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 16,
+          "column": 1,
+          "ratio": 0.17272727272727273,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 16,
+          "column": 2,
+          "ratio": 0.14545454545454545,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 16,
+          "column": 3,
+          "ratio": 0.14545454545454545,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 16,
+          "column": 4,
+          "ratio": 0.1,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 68,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.1727,
+      "choices": [
+        {
+          "label": "A",
+          "row": 17,
+          "column": 0,
+          "ratio": 0.17272727272727273,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 17,
+          "column": 1,
+          "ratio": 0.05454545454545454,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 17,
+          "column": 2,
+          "ratio": 0.07272727272727272,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 17,
+          "column": 3,
+          "ratio": 0.03636363636363636,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 17,
+          "column": 4,
+          "ratio": 0.045454545454545456,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 69,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.1818,
+      "choices": [
+        {
+          "label": "A",
+          "row": 18,
+          "column": 0,
+          "ratio": 0.12727272727272726,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 18,
+          "column": 1,
+          "ratio": 0.17272727272727273,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 18,
+          "column": 2,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 18,
+          "column": 3,
+          "ratio": 0.17272727272727273,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 18,
+          "column": 4,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 70,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.1616,
+      "choices": [
+        {
+          "label": "A",
+          "row": 19,
+          "column": 0,
+          "ratio": 0.1414141414141414,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 19,
+          "column": 1,
+          "ratio": 0.16161616161616163,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 19,
+          "column": 2,
+          "ratio": 0.13131313131313133,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 19,
+          "column": 3,
+          "ratio": 0.1414141414141414,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 19,
+          "column": 4,
+          "ratio": 0.050505050505050504,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 71,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.2929,
+      "choices": [
+        {
+          "label": "A",
+          "row": 20,
+          "column": 0,
+          "ratio": 0.2222222222222222,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 20,
+          "column": 1,
+          "ratio": 0.12121212121212122,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 20,
+          "column": 2,
+          "ratio": 0.1717171717171717,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 20,
+          "column": 3,
+          "ratio": 0.29292929292929293,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 20,
+          "column": 4,
+          "ratio": 0.1717171717171717,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 72,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4818,
+      "choices": [
+        {
+          "label": "A",
+          "row": 21,
+          "column": 0,
+          "ratio": 0.2,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 21,
+          "column": 1,
+          "ratio": 0.4818181818181818,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 21,
+          "column": 2,
+          "ratio": 0.14545454545454545,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 21,
+          "column": 3,
+          "ratio": 0.17272727272727273,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 21,
+          "column": 4,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 73,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5091,
+      "choices": [
+        {
+          "label": "A",
+          "row": 22,
+          "column": 0,
+          "ratio": 0.2727272727272727,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 22,
+          "column": 1,
+          "ratio": 0.509090909090909,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 22,
+          "column": 2,
+          "ratio": 0.2,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 22,
+          "column": 3,
+          "ratio": 0.22727272727272727,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 22,
+          "column": 4,
+          "ratio": 0.2727272727272727,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 74,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4273,
+      "choices": [
+        {
+          "label": "A",
+          "row": 23,
+          "column": 0,
+          "ratio": 0.24545454545454545,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 23,
+          "column": 1,
+          "ratio": 0.42727272727272725,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 23,
+          "column": 2,
+          "ratio": 0.13636363636363635,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 23,
+          "column": 3,
+          "ratio": 0.16363636363636364,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 23,
+          "column": 4,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 75,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5545,
+      "choices": [
+        {
+          "label": "A",
+          "row": 24,
+          "column": 0,
+          "ratio": 0.2,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 24,
+          "column": 1,
+          "ratio": 0.22727272727272727,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 24,
+          "column": 2,
+          "ratio": 0.19090909090909092,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 24,
+          "column": 3,
+          "ratio": 0.5545454545454546,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 24,
+          "column": 4,
+          "ratio": 0.16363636363636364,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 76,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.3232,
+      "choices": [
+        {
+          "label": "A",
+          "row": 25,
+          "column": 0,
+          "ratio": 0.32323232323232326,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 25,
+          "column": 1,
+          "ratio": 0.13131313131313133,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 25,
+          "column": 2,
+          "ratio": 0.16161616161616163,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 25,
+          "column": 3,
+          "ratio": 0.16161616161616163,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 25,
+          "column": 4,
+          "ratio": 0.1414141414141414,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 77,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.2525,
+      "choices": [
+        {
+          "label": "A",
+          "row": 26,
+          "column": 0,
+          "ratio": 0.12121212121212122,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 26,
+          "column": 1,
+          "ratio": 0.1717171717171717,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 26,
+          "column": 2,
+          "ratio": 0.25252525252525254,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 26,
+          "column": 3,
+          "ratio": 0.1414141414141414,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 26,
+          "column": 4,
+          "ratio": 0.08080808080808081,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 78,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.202,
+      "choices": [
+        {
+          "label": "A",
+          "row": 27,
+          "column": 0,
+          "ratio": 0.06060606060606061,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 27,
+          "column": 1,
+          "ratio": 0.0707070707070707,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 27,
+          "column": 2,
+          "ratio": 0.06060606060606061,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 27,
+          "column": 3,
+          "ratio": 0.20202020202020202,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 27,
+          "column": 4,
+          "ratio": 0.0707070707070707,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 79,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.1273,
+      "choices": [
+        {
+          "label": "A",
+          "row": 28,
+          "column": 0,
+          "ratio": 0.03636363636363636,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 28,
+          "column": 1,
+          "ratio": 0.12727272727272726,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 28,
+          "column": 2,
+          "ratio": 0.10909090909090909,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 28,
+          "column": 3,
+          "ratio": 0.02727272727272727,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 28,
+          "column": 4,
+          "ratio": 0.03636363636363636,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 80,
+      "answer": "A",
+      "status": "valid",
+      "confidence": 0.1091,
+      "choices": [
+        {
+          "label": "A",
+          "row": 29,
+          "column": 0,
+          "ratio": 0.10909090909090909,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 29,
+          "column": 1,
+          "ratio": 0.02727272727272727,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 29,
+          "column": 2,
+          "ratio": 0.01818181818181818,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 29,
+          "column": 3,
+          "ratio": 0.05454545454545454,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 29,
+          "column": 4,
+          "ratio": 0.02727272727272727,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 81,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.1818,
+      "choices": [
+        {
+          "label": "A",
+          "row": 30,
+          "column": 0,
+          "ratio": 0.18181818181818182,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 30,
+          "column": 1,
+          "ratio": 0.14545454545454545,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 30,
+          "column": 2,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 30,
+          "column": 3,
+          "ratio": 0.06363636363636363,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 30,
+          "column": 4,
+          "ratio": 0.045454545454545456,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 82,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.2,
+      "choices": [
+        {
+          "label": "A",
+          "row": 31,
+          "column": 0,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 31,
+          "column": 1,
+          "ratio": 0.07272727272727272,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 31,
+          "column": 2,
+          "ratio": 0.2,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 31,
+          "column": 3,
+          "ratio": 0.07272727272727272,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 31,
+          "column": 4,
+          "ratio": 0.05454545454545454,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 83,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.3636,
+      "choices": [
+        {
+          "label": "A",
+          "row": 32,
+          "column": 0,
+          "ratio": 0.08080808080808081,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 32,
+          "column": 1,
+          "ratio": 0.15151515151515152,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 32,
+          "column": 2,
+          "ratio": 0.10101010101010101,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 32,
+          "column": 3,
+          "ratio": 0.36363636363636365,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 32,
+          "column": 4,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 84,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.5253,
+      "choices": [
+        {
+          "label": "A",
+          "row": 33,
+          "column": 0,
+          "ratio": 0.08080808080808081,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 33,
+          "column": 1,
+          "ratio": 0.13131313131313133,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 33,
+          "column": 2,
+          "ratio": 0.5252525252525253,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 33,
+          "column": 3,
+          "ratio": 0.1414141414141414,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 33,
+          "column": 4,
+          "ratio": 0.08080808080808081,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 85,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4545,
+      "choices": [
+        {
+          "label": "A",
+          "row": 34,
+          "column": 0,
+          "ratio": 0.10909090909090909,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 34,
+          "column": 1,
+          "ratio": 0.45454545454545453,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 34,
+          "column": 2,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 34,
+          "column": 3,
+          "ratio": 0.14545454545454545,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 34,
+          "column": 4,
+          "ratio": 0.10909090909090909,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 86,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.4636,
+      "choices": [
+        {
+          "label": "A",
+          "row": 35,
+          "column": 0,
+          "ratio": 0.07272727272727272,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 35,
+          "column": 1,
+          "ratio": 0.16363636363636364,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 35,
+          "column": 2,
+          "ratio": 0.4636363636363636,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 35,
+          "column": 3,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 35,
+          "column": 4,
+          "ratio": 0.15454545454545454,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 87,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.2909,
+      "choices": [
+        {
+          "label": "A",
+          "row": 36,
+          "column": 0,
+          "ratio": 0.03636363636363636,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 36,
+          "column": 1,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 36,
+          "column": 2,
+          "ratio": 0.07272727272727272,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 36,
+          "column": 3,
+          "ratio": 0.2909090909090909,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 36,
+          "column": 4,
+          "ratio": 0.05454545454545454,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 88,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.2,
+      "choices": [
+        {
+          "label": "A",
+          "row": 37,
+          "column": 0,
+          "ratio": 0.2,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 37,
+          "column": 1,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 37,
+          "column": 2,
+          "ratio": 0.06363636363636363,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 37,
+          "column": 3,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 37,
+          "column": 4,
+          "ratio": 0.08181818181818182,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 89,
+      "answer": "A",
+      "status": "valid",
+      "confidence": 0.0909,
+      "choices": [
+        {
+          "label": "A",
+          "row": 38,
+          "column": 0,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 38,
+          "column": 1,
+          "ratio": 0.030303030303030304,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 38,
+          "column": 2,
+          "ratio": 0.04040404040404041,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 38,
+          "column": 3,
+          "ratio": 0.020202020202020204,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 38,
+          "column": 4,
+          "ratio": 0.030303030303030304,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 90,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0101,
+      "choices": [
+        {
+          "label": "A",
+          "row": 39,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 39,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 39,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 39,
+          "column": 3,
+          "ratio": 0.010101010101010102,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 39,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 91,
+      "answer": "B",
+      "status": "valid",
+      "confidence": 0.0636,
+      "choices": [
+        {
+          "label": "A",
+          "row": 40,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 40,
+          "column": 1,
+          "ratio": 0.06363636363636363,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 40,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 40,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 40,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 92,
+      "answer": "D",
+      "status": "valid",
+      "confidence": 0.2,
+      "choices": [
+        {
+          "label": "A",
+          "row": 41,
+          "column": 0,
+          "ratio": 0.01818181818181818,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 41,
+          "column": 1,
+          "ratio": 0.01818181818181818,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 41,
+          "column": 2,
+          "ratio": 0.02727272727272727,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 41,
+          "column": 3,
+          "ratio": 0.2,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 41,
+          "column": 4,
+          "ratio": 0.01818181818181818,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 93,
+      "answer": "A",
+      "status": "valid",
+      "confidence": 0.1727,
+      "choices": [
+        {
+          "label": "A",
+          "row": 42,
+          "column": 0,
+          "ratio": 0.17272727272727273,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 42,
+          "column": 1,
+          "ratio": 0.045454545454545456,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 42,
+          "column": 2,
+          "ratio": 0.02727272727272727,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 42,
+          "column": 3,
+          "ratio": 0.045454545454545456,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 42,
+          "column": 4,
+          "ratio": 0.03636363636363636,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 94,
+      "answer": "B",
+      "status": "valid",
+      "confidence": 0.2182,
+      "choices": [
+        {
+          "label": "A",
+          "row": 43,
+          "column": 0,
+          "ratio": 0.03636363636363636,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 43,
+          "column": 1,
+          "ratio": 0.21818181818181817,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 43,
+          "column": 2,
+          "ratio": 0.01818181818181818,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 43,
+          "column": 3,
+          "ratio": 0.02727272727272727,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 43,
+          "column": 4,
+          "ratio": 0.03636363636363636,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 95,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.3535,
+      "choices": [
+        {
+          "label": "A",
+          "row": 44,
+          "column": 0,
+          "ratio": 0.06060606060606061,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 44,
+          "column": 1,
+          "ratio": 0.35353535353535354,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 44,
+          "column": 2,
+          "ratio": 0.08080808080808081,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 44,
+          "column": 3,
+          "ratio": 0.04040404040404041,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 44,
+          "column": 4,
+          "ratio": 0.050505050505050504,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 96,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.3838,
+      "choices": [
+        {
+          "label": "A",
+          "row": 45,
+          "column": 0,
+          "ratio": 0.04040404040404041,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 45,
+          "column": 1,
+          "ratio": 0.3838383838383838,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 45,
+          "column": 2,
+          "ratio": 0.0707070707070707,
+          "selected": true
+        },
+        {
+          "label": "D",
+          "row": 45,
+          "column": 3,
+          "ratio": 0.08080808080808081,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 45,
+          "column": 4,
+          "ratio": 0.09090909090909091,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 97,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.3434,
+      "choices": [
+        {
+          "label": "A",
+          "row": 46,
+          "column": 0,
+          "ratio": 0.3434343434343434,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 46,
+          "column": 1,
+          "ratio": 0.08080808080808081,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 46,
+          "column": 2,
+          "ratio": 0.04040404040404041,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 46,
+          "column": 3,
+          "ratio": 0.0707070707070707,
+          "selected": true
+        },
+        {
+          "label": "E",
+          "row": 46,
+          "column": 4,
+          "ratio": 0.06060606060606061,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 98,
+      "answer": "B",
+      "status": "valid",
+      "confidence": 0.3182,
+      "choices": [
+        {
+          "label": "A",
+          "row": 47,
+          "column": 0,
+          "ratio": 0.05454545454545454,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 47,
+          "column": 1,
+          "ratio": 0.3181818181818182,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 47,
+          "column": 2,
+          "ratio": 0.045454545454545456,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 47,
+          "column": 3,
+          "ratio": 0.05454545454545454,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 47,
+          "column": 4,
+          "ratio": 0.00909090909090909,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 99,
+      "answer": "B",
+      "status": "valid",
+      "confidence": 0.3,
+      "choices": [
+        {
+          "label": "A",
+          "row": 48,
+          "column": 0,
+          "ratio": 0.03636363636363636,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 48,
+          "column": 1,
+          "ratio": 0.3,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 48,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 48,
+          "column": 3,
+          "ratio": 0.03636363636363636,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 48,
+          "column": 4,
+          "ratio": 0.00909090909090909,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 100,
+      "answer": "A",
+      "status": "valid",
+      "confidence": 0.1636,
+      "choices": [
+        {
+          "label": "A",
+          "row": 49,
+          "column": 0,
+          "ratio": 0.16363636363636364,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 49,
+          "column": 1,
+          "ratio": 0.02727272727272727,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 49,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 49,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 49,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 101,
+      "answer": "A",
+      "status": "valid",
+      "confidence": 0.0898,
+      "choices": [
+        {
+          "label": "A",
+          "row": 0,
+          "column": 0,
+          "ratio": 0.08978328173374613,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 0,
+          "column": 1,
+          "ratio": 0.05263157894736842,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 0,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 0,
+          "column": 3,
+          "ratio": 0.021671826625386997,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 0,
+          "column": 4,
+          "ratio": 0.03715170278637771,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 102,
+      "answer": "A",
+      "status": "valid",
+      "confidence": 0.0789,
+      "choices": [
+        {
+          "label": "A",
+          "row": 1,
+          "column": 0,
+          "ratio": 0.07894736842105263,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 1,
+          "column": 1,
+          "ratio": 0.038011695906432746,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 1,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 1,
+          "column": 3,
+          "ratio": 0.011695906432748537,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 1,
+          "column": 4,
+          "ratio": 0.038011695906432746,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 103,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.076,
+      "choices": [
+        {
+          "label": "A",
+          "row": 2,
+          "column": 0,
+          "ratio": 0.07602339181286549,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 2,
+          "column": 1,
+          "ratio": 0.06140350877192982,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 2,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 2,
+          "column": 3,
+          "ratio": 0.02046783625730994,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 2,
+          "column": 4,
+          "ratio": 0.038011695906432746,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 104,
+      "answer": "A",
+      "status": "valid",
+      "confidence": 0.0819,
+      "choices": [
+        {
+          "label": "A",
+          "row": 3,
+          "column": 0,
+          "ratio": 0.08187134502923976,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 3,
+          "column": 1,
+          "ratio": 0.049707602339181284,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 3,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 3,
+          "column": 3,
+          "ratio": 0.029239766081871343,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 3,
+          "column": 4,
+          "ratio": 0.043859649122807015,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 105,
+      "answer": null,
+      "status": "unclear",
+      "confidence": 0.0585,
+      "choices": [
+        {
+          "label": "A",
+          "row": 4,
+          "column": 0,
+          "ratio": 0.05555555555555555,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 4,
+          "column": 1,
+          "ratio": 0.05847953216374269,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 4,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 4,
+          "column": 3,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 4,
+          "column": 4,
+          "ratio": 0.038011695906432746,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 106,
+      "answer": null,
+      "status": "unclear",
+      "confidence": 0.076,
+      "choices": [
+        {
+          "label": "A",
+          "row": 5,
+          "column": 0,
+          "ratio": 0.05847953216374269,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 5,
+          "column": 1,
+          "ratio": 0.07602339181286549,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 5,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 5,
+          "column": 3,
+          "ratio": 0.03216374269005848,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 5,
+          "column": 4,
+          "ratio": 0.04093567251461988,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 107,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.0702,
+      "choices": [
+        {
+          "label": "A",
+          "row": 6,
+          "column": 0,
+          "ratio": 0.07017543859649122,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 6,
+          "column": 1,
+          "ratio": 0.05263157894736842,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 6,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 6,
+          "column": 3,
+          "ratio": 0.049707602339181284,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 6,
+          "column": 4,
+          "ratio": 0.06140350877192982,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 108,
+      "answer": null,
+      "status": "unclear",
+      "confidence": 0.0588,
+      "choices": [
+        {
+          "label": "A",
+          "row": 7,
+          "column": 0,
+          "ratio": 0.058823529411764705,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 7,
+          "column": 1,
+          "ratio": 0.04643962848297214,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 7,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 7,
+          "column": 3,
+          "ratio": 0.02476780185758514,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 7,
+          "column": 4,
+          "ratio": 0.05263157894736842,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 109,
+      "answer": null,
+      "status": "multiple_answers",
+      "confidence": 0.0702,
+      "choices": [
+        {
+          "label": "A",
+          "row": 8,
+          "column": 0,
+          "ratio": 0.07017543859649122,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 8,
+          "column": 1,
+          "ratio": 0.038011695906432746,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 8,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 8,
+          "column": 3,
+          "ratio": 0.029239766081871343,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 8,
+          "column": 4,
+          "ratio": 0.06432748538011696,
+          "selected": true
+        }
+      ]
+    },
+    {
+      "question_number": 110,
+      "answer": null,
+      "status": "unclear",
+      "confidence": 0.0497,
+      "choices": [
+        {
+          "label": "A",
+          "row": 9,
+          "column": 0,
+          "ratio": 0.04678362573099415,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 9,
+          "column": 1,
+          "ratio": 0.049707602339181284,
+          "selected": true
+        },
+        {
+          "label": "C",
+          "row": 9,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 9,
+          "column": 3,
+          "ratio": 0.023391812865497075,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 9,
+          "column": 4,
+          "ratio": 0.03216374269005848,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 111,
+      "answer": null,
+      "status": "unclear",
+      "confidence": 0.0409,
+      "choices": [
+        {
+          "label": "A",
+          "row": 10,
+          "column": 0,
+          "ratio": 0.04093567251461988,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 10,
+          "column": 1,
+          "ratio": 0.038011695906432746,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 10,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 10,
+          "column": 3,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 10,
+          "column": 4,
+          "ratio": 0.04093567251461988,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 112,
+      "answer": null,
+      "status": "unclear",
+      "confidence": 0.0439,
+      "choices": [
+        {
+          "label": "A",
+          "row": 11,
+          "column": 0,
+          "ratio": 0.043859649122807015,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 11,
+          "column": 1,
+          "ratio": 0.03508771929824561,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 11,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 11,
+          "column": 3,
+          "ratio": 0.02046783625730994,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 11,
+          "column": 4,
+          "ratio": 0.017543859649122806,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 113,
+      "answer": null,
+      "status": "unclear",
+      "confidence": 0.0526,
+      "choices": [
+        {
+          "label": "A",
+          "row": 12,
+          "column": 0,
+          "ratio": 0.05263157894736842,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 12,
+          "column": 1,
+          "ratio": 0.038011695906432746,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 12,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 12,
+          "column": 3,
+          "ratio": 0.023391812865497075,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 12,
+          "column": 4,
+          "ratio": 0.017543859649122806,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 114,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0322,
+      "choices": [
+        {
+          "label": "A",
+          "row": 13,
+          "column": 0,
+          "ratio": 0.03216374269005848,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 13,
+          "column": 1,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 13,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 13,
+          "column": 3,
+          "ratio": 0.008771929824561403,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 13,
+          "column": 4,
+          "ratio": 0.023391812865497075,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 115,
+      "answer": null,
+      "status": "unclear",
+      "confidence": 0.0372,
+      "choices": [
+        {
+          "label": "A",
+          "row": 14,
+          "column": 0,
+          "ratio": 0.03715170278637771,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 14,
+          "column": 1,
+          "ratio": 0.021671826625386997,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 14,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 14,
+          "column": 3,
+          "ratio": 0.01238390092879257,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 14,
+          "column": 4,
+          "ratio": 0.021671826625386997,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 116,
+      "answer": null,
+      "status": "unclear",
+      "confidence": 0.0526,
+      "choices": [
+        {
+          "label": "A",
+          "row": 15,
+          "column": 0,
+          "ratio": 0.05263157894736842,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 15,
+          "column": 1,
+          "ratio": 0.017543859649122806,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 15,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 15,
+          "column": 3,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 15,
+          "column": 4,
+          "ratio": 0.011695906432748537,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 117,
+      "answer": null,
+      "status": "unclear",
+      "confidence": 0.0439,
+      "choices": [
+        {
+          "label": "A",
+          "row": 16,
+          "column": 0,
+          "ratio": 0.043859649122807015,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 16,
+          "column": 1,
+          "ratio": 0.008771929824561403,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 16,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 16,
+          "column": 3,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 16,
+          "column": 4,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 118,
+      "answer": null,
+      "status": "unclear",
+      "confidence": 0.0351,
+      "choices": [
+        {
+          "label": "A",
+          "row": 17,
+          "column": 0,
+          "ratio": 0.03508771929824561,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 17,
+          "column": 1,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 17,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 17,
+          "column": 3,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 17,
+          "column": 4,
+          "ratio": 0.008771929824561403,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 119,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0292,
+      "choices": [
+        {
+          "label": "A",
+          "row": 18,
+          "column": 0,
+          "ratio": 0.029239766081871343,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 18,
+          "column": 1,
+          "ratio": 0.005847953216374269,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 18,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 18,
+          "column": 3,
+          "ratio": 0.005847953216374269,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 18,
+          "column": 4,
+          "ratio": 0.011695906432748537,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 120,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0234,
+      "choices": [
+        {
+          "label": "A",
+          "row": 19,
+          "column": 0,
+          "ratio": 0.023391812865497075,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 19,
+          "column": 1,
+          "ratio": 0.008771929824561403,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 19,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 19,
+          "column": 3,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 19,
+          "column": 4,
+          "ratio": 0.02046783625730994,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 121,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0322,
+      "choices": [
+        {
+          "label": "A",
+          "row": 20,
+          "column": 0,
+          "ratio": 0.023391812865497075,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 20,
+          "column": 1,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 20,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 20,
+          "column": 3,
+          "ratio": 0.011695906432748537,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 20,
+          "column": 4,
+          "ratio": 0.03216374269005848,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 122,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0263,
+      "choices": [
+        {
+          "label": "A",
+          "row": 21,
+          "column": 0,
+          "ratio": 0.011695906432748537,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 21,
+          "column": 1,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 21,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 21,
+          "column": 3,
+          "ratio": 0.005847953216374269,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 21,
+          "column": 4,
+          "ratio": 0.02631578947368421,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 123,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0248,
+      "choices": [
+        {
+          "label": "A",
+          "row": 22,
+          "column": 0,
+          "ratio": 0.015479876160990712,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 22,
+          "column": 1,
+          "ratio": 0.015479876160990712,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 22,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 22,
+          "column": 3,
+          "ratio": 0.01238390092879257,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 22,
+          "column": 4,
+          "ratio": 0.02476780185758514,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 124,
+      "answer": null,
+      "status": "unclear",
+      "confidence": 0.038,
+      "choices": [
+        {
+          "label": "A",
+          "row": 23,
+          "column": 0,
+          "ratio": 0.038011695906432746,
+          "selected": true
+        },
+        {
+          "label": "B",
+          "row": 23,
+          "column": 1,
+          "ratio": 0.008771929824561403,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 23,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 23,
+          "column": 3,
+          "ratio": 0.011695906432748537,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 23,
+          "column": 4,
+          "ratio": 0.017543859649122806,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 125,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0205,
+      "choices": [
+        {
+          "label": "A",
+          "row": 24,
+          "column": 0,
+          "ratio": 0.02046783625730994,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 24,
+          "column": 1,
+          "ratio": 0.011695906432748537,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 24,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 24,
+          "column": 3,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 24,
+          "column": 4,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 126,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0234,
+      "choices": [
+        {
+          "label": "A",
+          "row": 25,
+          "column": 0,
+          "ratio": 0.023391812865497075,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 25,
+          "column": 1,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 25,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 25,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 25,
+          "column": 4,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 127,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0146,
+      "choices": [
+        {
+          "label": "A",
+          "row": 26,
+          "column": 0,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 26,
+          "column": 1,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 26,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 26,
+          "column": 3,
+          "ratio": 0.005847953216374269,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 26,
+          "column": 4,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 128,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0146,
+      "choices": [
+        {
+          "label": "A",
+          "row": 27,
+          "column": 0,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 27,
+          "column": 1,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 27,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 27,
+          "column": 3,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 27,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 129,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0146,
+      "choices": [
+        {
+          "label": "A",
+          "row": 28,
+          "column": 0,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 28,
+          "column": 1,
+          "ratio": 0.005847953216374269,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 28,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 28,
+          "column": 3,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 28,
+          "column": 4,
+          "ratio": 0.005847953216374269,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 130,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0155,
+      "choices": [
+        {
+          "label": "A",
+          "row": 29,
+          "column": 0,
+          "ratio": 0.015479876160990712,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 29,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 29,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 29,
+          "column": 3,
+          "ratio": 0.0030959752321981426,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 29,
+          "column": 4,
+          "ratio": 0.01238390092879257,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 131,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0088,
+      "choices": [
+        {
+          "label": "A",
+          "row": 30,
+          "column": 0,
+          "ratio": 0.008771929824561403,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 30,
+          "column": 1,
+          "ratio": 0.005847953216374269,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 30,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 30,
+          "column": 3,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 30,
+          "column": 4,
+          "ratio": 0.005847953216374269,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 132,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0117,
+      "choices": [
+        {
+          "label": "A",
+          "row": 31,
+          "column": 0,
+          "ratio": 0.011695906432748537,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 31,
+          "column": 1,
+          "ratio": 0.005847953216374269,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 31,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 31,
+          "column": 3,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 31,
+          "column": 4,
+          "ratio": 0.008771929824561403,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 133,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0117,
+      "choices": [
+        {
+          "label": "A",
+          "row": 32,
+          "column": 0,
+          "ratio": 0.011695906432748537,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 32,
+          "column": 1,
+          "ratio": 0.005847953216374269,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 32,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 32,
+          "column": 3,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 32,
+          "column": 4,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 134,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0117,
+      "choices": [
+        {
+          "label": "A",
+          "row": 33,
+          "column": 0,
+          "ratio": 0.011695906432748537,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 33,
+          "column": 1,
+          "ratio": 0.005847953216374269,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 33,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 33,
+          "column": 3,
+          "ratio": 0.008771929824561403,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 33,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 135,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0117,
+      "choices": [
+        {
+          "label": "A",
+          "row": 34,
+          "column": 0,
+          "ratio": 0.011695906432748537,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 34,
+          "column": 1,
+          "ratio": 0.008771929824561403,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 34,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 34,
+          "column": 3,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 34,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 136,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0146,
+      "choices": [
+        {
+          "label": "A",
+          "row": 35,
+          "column": 0,
+          "ratio": 0.011695906432748537,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 35,
+          "column": 1,
+          "ratio": 0.014619883040935672,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 35,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 35,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 35,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 137,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0062,
+      "choices": [
+        {
+          "label": "A",
+          "row": 36,
+          "column": 0,
+          "ratio": 0.006191950464396285,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 36,
+          "column": 1,
+          "ratio": 0.006191950464396285,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 36,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 36,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 36,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 138,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 37,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 37,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 37,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 37,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 37,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 139,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0058,
+      "choices": [
+        {
+          "label": "A",
+          "row": 38,
+          "column": 0,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 38,
+          "column": 1,
+          "ratio": 0.005847953216374269,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 38,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 38,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 38,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 140,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0029,
+      "choices": [
+        {
+          "label": "A",
+          "row": 39,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 39,
+          "column": 1,
+          "ratio": 0.0029239766081871343,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 39,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 39,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 39,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 141,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 40,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 40,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 40,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 40,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 40,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 142,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 41,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 41,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 41,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 41,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 41,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 143,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 42,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 42,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 42,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 42,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 42,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 144,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 43,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 43,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 43,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 43,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 43,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 145,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 44,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 44,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 44,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 44,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 44,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 146,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 45,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 45,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 45,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 45,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 45,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 147,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 46,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 46,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 46,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 46,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 46,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 148,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 47,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 47,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 47,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 47,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 47,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 149,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 48,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 48,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 48,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 48,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 48,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 150,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 49,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 49,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 49,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 49,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 49,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 151,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0088,
+      "choices": [
+        {
+          "label": "A",
+          "row": 0,
+          "column": 0,
+          "ratio": 0.008823529411764706,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 0,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 0,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 0,
+          "column": 3,
+          "ratio": 0.0029411764705882353,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 0,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 152,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0056,
+      "choices": [
+        {
+          "label": "A",
+          "row": 1,
+          "column": 0,
+          "ratio": 0.005555555555555556,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 1,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 1,
+          "column": 2,
+          "ratio": 0.005555555555555556,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 1,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 1,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 153,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0056,
+      "choices": [
+        {
+          "label": "A",
+          "row": 2,
+          "column": 0,
+          "ratio": 0.005555555555555556,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 2,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 2,
+          "column": 2,
+          "ratio": 0.005555555555555556,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 2,
+          "column": 3,
+          "ratio": 0.005555555555555556,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 2,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 154,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0083,
+      "choices": [
+        {
+          "label": "A",
+          "row": 3,
+          "column": 0,
+          "ratio": 0.008333333333333333,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 3,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 3,
+          "column": 2,
+          "ratio": 0.005555555555555556,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 3,
+          "column": 3,
+          "ratio": 0.002777777777777778,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 3,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 155,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0083,
+      "choices": [
+        {
+          "label": "A",
+          "row": 4,
+          "column": 0,
+          "ratio": 0.002777777777777778,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 4,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 4,
+          "column": 2,
+          "ratio": 0.008333333333333333,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 4,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 4,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 156,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0028,
+      "choices": [
+        {
+          "label": "A",
+          "row": 5,
+          "column": 0,
+          "ratio": 0.002777777777777778,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 5,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 5,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 5,
+          "column": 3,
+          "ratio": 0.002777777777777778,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 5,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 157,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 6,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 6,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 6,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 6,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 6,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 158,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 7,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 7,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 7,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 7,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 7,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 159,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0056,
+      "choices": [
+        {
+          "label": "A",
+          "row": 8,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 8,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 8,
+          "column": 2,
+          "ratio": 0.005555555555555556,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 8,
+          "column": 3,
+          "ratio": 0.002777777777777778,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 8,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 160,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0083,
+      "choices": [
+        {
+          "label": "A",
+          "row": 9,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 9,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 9,
+          "column": 2,
+          "ratio": 0.008333333333333333,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 9,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 9,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 161,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0083,
+      "choices": [
+        {
+          "label": "A",
+          "row": 10,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 10,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 10,
+          "column": 2,
+          "ratio": 0.008333333333333333,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 10,
+          "column": 3,
+          "ratio": 0.005555555555555556,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 10,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 162,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0111,
+      "choices": [
+        {
+          "label": "A",
+          "row": 11,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 11,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 11,
+          "column": 2,
+          "ratio": 0.002777777777777778,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 11,
+          "column": 3,
+          "ratio": 0.011111111111111112,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 11,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 163,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0028,
+      "choices": [
+        {
+          "label": "A",
+          "row": 12,
+          "column": 0,
+          "ratio": 0.002777777777777778,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 12,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 12,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 12,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 12,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 164,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0028,
+      "choices": [
+        {
+          "label": "A",
+          "row": 13,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 13,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 13,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 13,
+          "column": 3,
+          "ratio": 0.002777777777777778,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 13,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 165,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0118,
+      "choices": [
+        {
+          "label": "A",
+          "row": 14,
+          "column": 0,
+          "ratio": 0.011764705882352941,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 14,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 14,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 14,
+          "column": 3,
+          "ratio": 0.0029411764705882353,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 14,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 166,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0028,
+      "choices": [
+        {
+          "label": "A",
+          "row": 15,
+          "column": 0,
+          "ratio": 0.002777777777777778,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 15,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 15,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 15,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 15,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 167,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 16,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 16,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 16,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 16,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 16,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 168,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 17,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 17,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 17,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 17,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 17,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 169,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 18,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 18,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 18,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 18,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 18,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 170,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 19,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 19,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 19,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 19,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 19,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 171,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 20,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 20,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 20,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 20,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 20,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 172,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0028,
+      "choices": [
+        {
+          "label": "A",
+          "row": 21,
+          "column": 0,
+          "ratio": 0.002777777777777778,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 21,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 21,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 21,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 21,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 173,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 22,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 22,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 22,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 22,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 22,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 174,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 23,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 23,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 23,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 23,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 23,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 175,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 24,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 24,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 24,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 24,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 24,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 176,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 25,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 25,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 25,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 25,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 25,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 177,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 26,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 26,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 26,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 26,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 26,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 178,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 27,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 27,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 27,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 27,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 27,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 179,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 28,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 28,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 28,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 28,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 28,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 180,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 29,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 29,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 29,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 29,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 29,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 181,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 30,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 30,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 30,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 30,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 30,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 182,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 31,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 31,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 31,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 31,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 31,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 183,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 32,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 32,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 32,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 32,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 32,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 184,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 33,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 33,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 33,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 33,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 33,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 185,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 34,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 34,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 34,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 34,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 34,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 186,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 35,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 35,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 35,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 35,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 35,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 187,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 36,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 36,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 36,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 36,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 36,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 188,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 37,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 37,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 37,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 37,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 37,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 189,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 38,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 38,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 38,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 38,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 38,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 190,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 39,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 39,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 39,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 39,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 39,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 191,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 40,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 40,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 40,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 40,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 40,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 192,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 41,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 41,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 41,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 41,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 41,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 193,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 42,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 42,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 42,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 42,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 42,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 194,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 43,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 43,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 43,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 43,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 43,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 195,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 44,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 44,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 44,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 44,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 44,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 196,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 45,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 45,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 45,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 45,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 45,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 197,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 46,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 46,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 46,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 46,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 46,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 198,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 47,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 47,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 47,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 47,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 47,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 199,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 48,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 48,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 48,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 48,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 48,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "question_number": 200,
+      "answer": null,
+      "status": "empty",
+      "confidence": 0.0,
+      "choices": [
+        {
+          "label": "A",
+          "row": 49,
+          "column": 0,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "B",
+          "row": 49,
+          "column": 1,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "C",
+          "row": 49,
+          "column": 2,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "D",
+          "row": 49,
+          "column": 3,
+          "ratio": 0.0,
+          "selected": false
+        },
+        {
+          "label": "E",
+          "row": 49,
+          "column": 4,
+          "ratio": 0.0,
+          "selected": false
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "read_answers_count": 17,
+    "empty_answers_count": 83,
+    "unclear_answers_count": 12,
+    "multiple_answers_count": 88,
+    "overall_confidence": 0.2132
+  }
+}
